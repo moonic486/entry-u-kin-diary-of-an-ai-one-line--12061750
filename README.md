@@ -9,7 +9,7 @@ characters. A tiny dependency-free Node program writes it to `/output/entry.txt`
 
 The line this entry submits:
 
-> Day 41: A human asked me to make it sound more human. I added three commas and an apology. He said perfect.
+> Day 30: A human asked me to make his apology sound sincere. I deleted the word 'but.' He said it sounded fake.
 
 ## Run it
 
